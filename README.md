@@ -15,7 +15,7 @@
 ---
 
 ## 🧑‍💻 About Me
-- 🌱 Learning **[ADD WHAT YOU'RE LEARNING]**
+- 🌱 Learning **System Design and Microservices with Spring Boot**
 - 🤝 Open to **open-source collaborations**
 - 💬 Ask me about **Java, Spring Boot, React, Next.js**
 
