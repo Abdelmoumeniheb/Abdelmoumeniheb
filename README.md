@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/iheb-abdelmoumen"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://www.codewars.com/users/Iheb_Abdelmoumen"><img src="https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=codewars&logoColor=white" /></a>
-  <a href="https://cssbattle.dev/player/YOUR_CSSBATTLE_USERNAME"><img src="https://img.shields.io/badge/CSSBattle-E5A549?style=for-the-badge&logo=css3&logoColor=black" /></a>
+  <a href="https://cssbattle.dev/player/abdelmoumeniheb"><img src="https://img.shields.io/badge/CSSBattle-E5A549?style=for-the-badge&logo=css3&logoColor=black" /></a>
   <img src="https://komarev.com/ghpvc/?username=Abdelmoumeniheb&color=2F81F7&style=for-the-badge&label=Profile+Views" />
 </p>
 
