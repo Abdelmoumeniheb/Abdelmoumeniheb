@@ -47,6 +47,6 @@
   </a>
   <br/>
   <a href="https://cssbattle.dev/player/Abdelmoumen_iheb">
-    <img src="https://img.shields.io/badge/CSSBattle-My_Profile-E5A549?style=flat-square&logo=css3&logoColor=black" />
+    <img src="https://img.shields.io/badge/CSSBattle-Rank_%235925_|_Score_24212.19-E5A549?style=flat-square&logo=css3&logoColor=black" />
   </a>
 </p>
