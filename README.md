@@ -46,7 +46,7 @@
     <img src="https://github.r2v.ch/codewars?user=Iheb_Abdelmoumen&stroke=%23BB432C" />
   </a>
   <br/>
-  <a href="https://cssbattle.dev/player/YOUR_CSSBATTLE_USERNAME">
+  <a href="https://cssbattle.dev/player/Abdelmoumen_iheb">
     <img src="https://img.shields.io/badge/CSSBattle-My_Profile-E5A549?style=flat-square&logo=css3&logoColor=black" />
   </a>
 </p>
